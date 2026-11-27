@@ -1,0 +1,375 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Veylune creates personalized digital gifts for birthdays, anniversaries and meaningful moments.">
+  <title>Veylune | Little Moments, Made Magical</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a class="logo" href="#home" aria-label="Veylune home">
+      <span class="moon">☾</span> Veylune
+    </a>
+
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a class="active" href="#home">Home</a>
+      <a href="#gifts">Our Gifts</a>
+      <a href="#about">About</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <button class="nav-button open-order" data-gift="Custom Gift">
+      ♡ Create a Gift <span>→</span>
+    </button>
+  </header>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="hero-stars" aria-hidden="true">
+        ✦　·　✧　　 ·　✦　 ·　✧
+      </div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow">A DIGITAL GIFTING EXPERIENCE</p>
+
+        <h1>Veylune<span>.</span></h1>
+
+        <h2>Little moments, made magical.</h2>
+
+        <p class="hero-description">
+          Turn your feelings into beautiful personalized websites
+          for birthdays, anniversaries and every little reason to celebrate.
+        </p>
+
+        <div class="hero-actions">
+          <a class="button button-primary" href="#gifts">
+            Explore Gifts <span>→</span>
+          </a>
+
+          <a class="button button-ghost" href="#how">
+            ▷ <span>How it works</span>
+          </a>
+        </div>
+
+        <p class="hero-note">
+          Made with care, just for your favorite person.
+        </p>
+      </div>
+
+      <div class="hero-visual reveal">
+        <img src="./pictures/hero-gift.jpg" alt="A romantic gift box with a rose">
+
+        <div class="image-caption">
+          <span>01 / A little surprise</span>
+          <span>✧</span>
+        </div>
+      </div>
+
+      <span class="hero-orbit orbit-one" aria-hidden="true"></span>
+      <span class="hero-orbit orbit-two" aria-hidden="true"></span>
+    </section>
+
+    <!-- FEATURES -->
+    <section class="features" aria-label="Veylune features">
+      <div class="feature">
+        <span class="feature-icon">◇</span>
+        <div>
+          <strong>Personalized</strong>
+          <small>Just for them</small>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">↗</span>
+        <div>
+          <strong>Instant Delivery</strong>
+          <small>Share by link</small>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">♡</span>
+        <div>
+          <strong>Beautiful Designs</strong>
+          <small>Made with love</small>
+        </div>
+      </div>
+
+      <div class="feature">
+        <span class="feature-icon">♧</span>
+        <div>
+          <strong>Easy & Reliable</strong>
+          <small>Simple ordering</small>
+        </div>
+      </div>
+    </section>
+
+    <!-- GIFT COLLECTION -->
+    <section class="section gifts-section" id="gifts">
+      <div class="section-heading reveal">
+        <p class="eyebrow">OUR GIFTS</p>
+        <h2>Choose the perfect way to <em>say it</em> ♡</h2>
+        <p>Little websites made around your memories, your words and your person.</p>
+      </div>
+
+      <div class="gift-grid">
+        <article class="gift-card reveal">
+          <div class="gift-image">
+            <img src="./pictures/birthday-cake.jpg" alt="Birthday cake and candlelight">
+            <span class="tag">BIRTHDAY</span>
+          </div>
+          <div class="gift-info">
+            <div>
+              <h3>The Birthday Experience</h3>
+              <p>A surprise filled with wishes.</p>
+            </div>
+            <button class="circle-arrow open-order" data-gift="Birthday Experience">→</button>
+          </div>
+        </article>
+
+        <article class="gift-card reveal">
+          <div class="gift-image">
+            <img src="./pictures/floating-rose-petals.jpg" alt="Romantic red roses">
+            <span class="tag">ANNIVERSARY</span>
+          </div>
+          <div class="gift-info">
+            <div>
+              <h3>Our Little Story</h3>
+              <p>Your memories, forever.</p>
+            </div>
+            <button class="circle-arrow open-order" data-gift="Anniversary Experience">→</button>
+          </div>
+        </article>
+
+        <article class="gift-card reveal">
+          <div class="gift-image">
+            <img src="./pictures/friendship-teddies.jpg" alt="Two teddy bears together">
+            <span class="tag">FRIENDSHIP</span>
+          </div>
+          <div class="gift-info">
+            <div>
+              <h3>My Favorite Human</h3>
+              <p>Because you mean the world.</p>
+            </div>
+            <button class="circle-arrow open-order" data-gift="Friendship Gift">→</button>
+          </div>
+        </article>
+
+        <article class="gift-card reveal">
+          <div class="gift-image">
+            <img src="./pictures/polaroid-memories.jpg" alt="Polaroid photographs">
+            <span class="tag">MEMORIES</span>
+          </div>
+          <div class="gift-info">
+            <div>
+              <h3>Memory Lane</h3>
+              <p>A little home for your moments.</p>
+            </div>
+            <button class="circle-arrow open-order" data-gift="Memory Lane Gift">→</button>
+          </div>
+        </article>
+
+        <article class="gift-card reveal">
+          <div class="gift-image">
+            <img src="./pictures/message-bottle.jpg" alt="A glowing message in a bottle">
+            <span class="tag">JUST BECAUSE</span>
+          </div>
+          <div class="gift-info">
+            <div>
+              <h3>A Note from the Heart</h3>
+              <p>Say what words sometimes can't.</p>
+            </div>
+            <button class="circle-arrow open-order" data-gift="Just Because Gift">→</button>
+          </div>
+        </article>
+
+        <article class="gift-card reveal">
+          <div class="gift-image">
+            <img src="pictures/rose-under-glass.jpg" alt="A rose preserved under glass">
+            <span class="tag">CUSTOM</span>
+          </div>
+          <div class="gift-info">
+            <div>
+              <h3>Your Own Little World</h3>
+              <p>Dream it, we'll create it.</p>
+            </div>
+            <button class="circle-arrow open-order" data-gift="Custom Gift">→</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="how-section section" id="how">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A SIMPLE LITTLE PROCESS</p>
+        <h2>From your heart <em>to their screen.</em></h2>
+      </div>
+
+      <div class="steps">
+        <div class="step reveal">
+          <span>01</span>
+          <h3>Choose a style</h3>
+          <p>Pick the occasion and the kind of digital gift you love.</p>
+        </div>
+
+        <div class="step reveal">
+          <span>02</span>
+          <h3>Share your details</h3>
+          <p>Send us names, photos, memories and your special message.</p>
+        </div>
+
+        <div class="step reveal">
+          <span>03</span>
+          <h3>Receive your link</h3>
+          <p>Your personalized gift page is ready to share with them.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="about-section section" id="about">
+      <div class="about-copy reveal">
+        <p class="eyebrow">ABOUT VEYLUNE</p>
+        <h2>Some feelings deserve <em>more than words.</em></h2>
+        <p>
+          We create personalized digital gifts that turn your memories
+          into something magical. Every page is made to feel personal—
+          like a little world created for someone you love.
+        </p>
+        <a class="text-link" href="#contact">
+          Let's make something meaningful <span>→</span>
+        </a>
+      </div>
+
+      <div class="about-image reveal">
+        <img src="./pictures/romantic-roses.jpg" alt="Deep red roses in a dreamy setting">
+        <div class="about-stamp">made<br>with ♡</div>
+      </div>
+    </section>
+
+    <!-- QUOTE BANNER -->
+    <section class="quote-banner reveal">
+      <img src="./pictures/cloud-background.jpg" alt="" aria-hidden="true">
+
+      <div>
+        <p>Turn your feelings into something special...</p>
+        <span>Only at Veylune ♡</span>
+      </div>
+
+      <button class="button button-outline open-order" data-gift="Custom Gift">
+        Create yours <span>→</span>
+      </button>
+    </section>
+
+    <!-- FAQ -->
+    <section class="faq-section section" id="faqs">
+      <div class="section-heading reveal">
+        <p class="eyebrow">A FEW LITTLE QUESTIONS</p>
+        <h2>Curious? <em>We've got you.</em></h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>What exactly is a digital gift website?<span>+</span></summary>
+          <p>It's a personalized webpage made for someone special. It can include your message, photos, memories, music or little interactive surprises.</p>
+        </details>
+
+        <details>
+          <summary>How will I receive the gift?<span>+</span></summary>
+          <p>After the page is created, you'll receive a shareable link that you can send to your person.</p>
+        </details>
+
+        <details>
+          <summary>Can I customize the design?<span>+</span></summary>
+          <p>Yes! Share the occasion, colors, photos and ideas you have in mind. We'll use them to personalize the experience.</p>
+        </details>
+
+        <details>
+          <summary>How do I place an order?<span>+</span></summary>
+          <p>Choose a gift above and use the order form to send your details. We'll contact you to confirm the design and pricing.</p>
+        </details>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="contact-section section" id="contact">
+      <div class="contact-card reveal">
+        <p class="eyebrow">YOUR IDEA, OUR LITTLE MAGIC</p>
+        <h2>Ready to make someone <em>smile?</em></h2>
+        <p>Tell us who you're celebrating and we'll help you create a gift they'll remember.</p>
+        <button class="button button-primary open-order" data-gift="Custom Gift">
+          Start your gift <span>→</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <a class="logo" href="#home"><span class="moon">☾</span> Veylune</a>
+    <p>Little moments, made magical.</p>
+    <div class="footer-links">
+      <a href="#gifts">Our Gifts</a>
+      <a href="#faqs">FAQs</a>
+      <a href="#contact">Contact</a>
+    </div>
+    <small>© <span id="year"></span> Veylune. Made with ♡</small>
+  </footer>
+
+  <!-- ORDER MODAL -->
+  <dialog class="order-modal" id="orderModal">
+    <div class="modal-head">
+      <div>
+        <p class="eyebrow">LET'S CREATE SOMETHING</p>
+        <h2>Your little gift</h2>
+      </div>
+      <button class="modal-close" aria-label="Close order form">×</button>
+    </div>
+
+    <form id="orderForm">
+      <label for="giftType">Gift type</label>
+      <select id="giftType" name="giftType" required>
+        <option value="Birthday Experience">Birthday Experience</option>
+        <option value="Anniversary Experience">Anniversary Experience</option>
+        <option value="Friendship Gift">Friendship Gift</option>
+        <option value="Memory Lane Gift">Memory Lane Gift</option>
+        <option value="Just Because Gift">Just Because Gift</option>
+        <option value="Custom Gift">Custom Gift</option>
+      </select>
+
+      <label for="customerName">Your name</label>
+      <input id="customerName" name="customerName" type="text" placeholder="Your name" required>
+
+      <label for="recipientName">Who is it for?</label>
+      <input id="recipientName" name="recipientName" type="text" placeholder="Their name" required>
+
+      <label for="occasion">Occasion / idea</label>
+      <textarea id="occasion" name="occasion" rows="3" placeholder="Tell us a little about your idea..."></textarea>
+
+      <button class="button button-primary form-submit" type="submit">
+        Send order enquiry <span>→</span>
+      </button>
+
+      <p class="form-note">This opens WhatsApp with your enquiry. Please set your business number in script.js first.</p>
+    </form>
+  </dialog>
+
+  <div class="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
